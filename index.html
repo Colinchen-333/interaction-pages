@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interaction Browser Bridge - 隐私政策</title>
+<style>
+  body { font-family: -apple-system, "PingFang SC", "Helvetica Neue", sans-serif; max-width: 720px; margin: 0 auto; padding: 40px 20px; color: #333; line-height: 1.8; }
+  h1 { font-size: 24px; margin-bottom: 8px; }
+  h2 { font-size: 18px; margin-top: 32px; }
+  .date { color: #888; font-size: 14px; margin-bottom: 32px; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 8px; }
+</style>
+</head>
+<body>
+<h1>Interaction Browser Bridge - 隐私政策</h1>
+<p class="date">最后更新：2026 年 3 月 14 日</p>
+
+<h2>概述</h2>
+<p>Interaction Browser Bridge 是 Interaction Desktop 的浏览器伴侣扩展，用于在本地连接桌面应用与 Chrome 浏览器，使 AI Agent 能够操作网页。</p>
+
+<h2>数据收集</h2>
+<p>本扩展<strong>不收集、不存储、不传输</strong>任何用户个人数据到远程服务器。</p>
+
+<h2>本地通信</h2>
+<p>扩展通过本地 WebSocket（127.0.0.1）与 Interaction Desktop 桌面应用通信。所有数据仅在用户本机内部传输，包括：</p>
+<ul>
+  <li>页面文本和 DOM 结构（用于 AI Agent 理解页面内容）</li>
+  <li>控制台日志（用于调试）</li>
+  <li>网络请求记录（用于页面分析）</li>
+  <li>页面截图（用于视觉理解）</li>
+</ul>
+<p>上述数据<strong>不会离开用户的电脑</strong>，不会发送到任何外部服务器。</p>
+
+<h2>权限说明</h2>
+<ul>
+  <li><strong>tabs</strong>：管理浏览器标签页（创建、切换、关闭）</li>
+  <li><strong>scripting</strong>：在页面注入内容脚本以执行 DOM 操作</li>
+  <li><strong>webNavigation</strong>：监听导航事件，同步页面状态</li>
+  <li><strong>webRequest</strong>：被动监控网络请求用于调试分析</li>
+  <li><strong>host_permissions</strong>：AI Agent 需要操作用户访问的任意网页</li>
+</ul>
+
+<h2>数据安全</h2>
+<ul>
+  <li>所有通信使用配对令牌和握手协议进行身份验证</li>
+  <li>扩展仅在 Interaction Desktop 运行时工作</li>
+  <li>未经用户主动操作，扩展不会自动执行任何浏览器操作</li>
+</ul>
+
+<h2>第三方服务</h2>
+<p>本扩展不使用任何第三方分析、广告或数据收集服务。</p>
+
+<h2>变更</h2>
+<p>如隐私政策有更新，我们会在此页面发布最新版本。</p>
+
+<h2>联系方式</h2>
+<p>如有隐私相关问题，请联系：colin13909007335@outlook.com</p>
+</body>
+</html>
